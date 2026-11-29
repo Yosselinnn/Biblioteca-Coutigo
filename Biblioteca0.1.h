@@ -26,7 +26,7 @@ using vacio=void;
 
 template <typename T>
     inline void imprimir(const T& valor){
-        std::cout << valor;
+        std::cout << valor<< std::endl;
     }
 template <typename T, typename U, typename... Args> 
         inline void imprimir(const T& valor, const U& valor2, const Args&... valores){
@@ -112,6 +112,17 @@ inline void advertencia(const T& valor){
 #define si if
 #define sino else
 
+#define seleccionar switch 
+#define caso case
+#define por_defecto default
+#define interrumpir break
+#define continuar continue
+
+#define bucle_para for
+#define haacer do
+#define mientras while
+
+
 //matematicas
 inline double raiz_cuadrada(double valor){
     return std::sqrt(valor);
@@ -140,5 +151,80 @@ inline double valor_absoluto(double valor){
 inline double elevar_potencia(double base, double exponente){
     return std::pow(base, exponente);
 }
-#endif  
 
+//simbolos matematicos
+template <typename T, typename U>
+inline auto sumar(const T& a, const U& b){
+    return a+b;
+}
+
+template <typename T,typename U>
+inline auto restar(const T& a, const U& b){
+    return a-b;
+}
+
+template <typename T, typename U>
+inline auto multiplicar(const T& a, const U& b){
+    return a*b;
+}
+
+template <typename T, typename U>
+inline auto dividir(const T& a, const U& b){
+    return a/b;
+}
+
+template <typename T>
+inline T sumar_en_uno(const T& a){
+    return a++;
+}
+
+template <typename T>
+inline T reastar_en_uno(const T& a){
+    return a--;
+}
+
+template <typename T, typename U>
+inline auto sumar_y_asignar(const T& valor, const T& sumar){
+    return valor+=sumar;
+}
+
+template <typename T, typename U>
+inline auto restar_y_asignar(const T& valor, const T& restar){
+    return valor-=restar;
+
+
+}
+
+//comparar cantidades
+
+
+template <typename T, typename U>
+inline bool igual_a(const T& a, const U& b){
+    return a==b;
+}
+
+template <typename T, typename U>
+inline bool diferente_de(const T& a, const U& b){
+    return a!=b;
+}
+
+template <typename T, typename U>
+inline bool mayor_que(const T& a, const U& b){
+    return a>b;
+}
+
+template <typename T, typename U>
+inline bool menor_que(const T& a, const U& b){
+    return a<b;
+}
+
+template <typename T, typename U>
+inline bool mayor_o_igual_que(const T& a, const U& b){
+    return a>=b;
+}
+
+template <typename T, typename U>
+inline bool menor_o_igual_que(const T& a, const U& b){
+    return a<=b;
+}
+#endif  
