@@ -119,7 +119,7 @@ inline void advertencia(const T& valor){
 #define continuar continue
 
 #define bucle_para for
-#define haacer do
+#define hacer do
 #define mientras while
 
 
@@ -174,22 +174,22 @@ inline auto dividir(const T& a, const U& b){
 }
 
 template <typename T>
-inline T sumar_en_uno(const T& a){
+inline T sumar_en_uno(T& a){
     return a++;
 }
 
 template <typename T>
-inline T reastar_en_uno(const T& a){
+inline T restar_en_uno(T& a){
     return a--;
 }
 
 template <typename T, typename U>
-inline auto sumar_y_asignar(const T& valor, const T& sumar){
+inline auto sumar_y_asignar(T& valor, const U& sumar){
     return valor+=sumar;
 }
 
 template <typename T, typename U>
-inline auto restar_y_asignar(const T& valor, const T& restar){
+inline auto restar_y_asignar(T& valor, const U& restar){
     return valor-=restar;
 
 
